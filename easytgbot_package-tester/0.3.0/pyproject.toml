@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "easytgbot-lib"
+version = "0.3.0"
+description = "Проста обгортка над pyTelegramBotAPI для запуску консольних Python-скриптів (print та input) у Telegram."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+{ name = "Santho8683" }
+]
+dependencies = [
+"pyTelegramBotAPI>=4.14.0",
+]
+[tool.setuptools]
+py-modules = ["easytgbot_lib"]

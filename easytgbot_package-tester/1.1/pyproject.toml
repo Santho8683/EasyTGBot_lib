@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "easytgbot"
+version = "1.1.0"
+description = "Run interactive Python scripts in Telegram with live message editing and state persistence"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+"pyTelegramBotAPI>=4.14.0",
+]
+[tool.setuptools]
+py-modules = ["easytgbot_lib"]
